@@ -2,7 +2,7 @@
 
 **🌐 English** · [Português](README.pt.md) · [Español](README.es.md)
 
-<img src="assets/banner.svg" alt="Documentação para Estruturação de Projetos em Vibe Coding — Matheus Mello" width="100%">
+<img src="assets/banner-en.svg" alt="Project Structuring Documentation for Vibe Coding — Matheus Mello" width="100%">
 
 *Eight documents to write before asking an AI for a single line of code, so your agent builds what you decided instead of inventing what it guessed: product, design, architecture, data, security, code style, tests and how the AI works with you.*
 

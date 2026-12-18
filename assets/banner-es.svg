@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Documentación para Estructurar Proyectos en Vibe Coding</title>
+  <desc id="d">Ocho documentos para escribir antes de la primera línea de código: PRD, sistema de diseño, arquitectura, base de datos, seguridad, estilo de código, pruebas y AGENTS.md.</desc>
+  <rect width="1200" height="320" fill="#E8E9E7"/>
+  <rect x="0" y="319" width="1200" height="1" fill="#1A1A1A" opacity="0.12"/>
+
+  <!-- name -->
+  <text x="76" y="118" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="43" font-weight="900" letter-spacing="-1.5" fill="#1A1A1A">Documentación para Estructurar</text>
+  <text x="76" y="168" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="43" font-weight="900" letter-spacing="-1.5" fill="#1A1A1A">Proyectos en Vibe Coding</text>
+
+  <!-- roles -->
+  <text x="80" y="216" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1A1A1A">PRD · Diseño · Arquitectura · Datos · Seguridad · Pruebas</text>
+  <text x="80" y="252" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" fill="#4A4A4A">8 documentos antes de la primera línea de código</text>
+
+  <!-- offset frame -->
+  <rect x="898" y="62" width="220" height="220" fill="#69192A"/>
+  <rect x="876" y="40" width="220" height="220" fill="#E8E9E7" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="986" y="176" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="84" font-weight="900" letter-spacing="-4" fill="#69192A">VC</text>
+  <rect x="946" y="196" width="80" height="6" fill="#1F9FA8"/>
+</svg>

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Português](README.pt.md) · **🌐 Español**
 
-<img src="assets/banner.svg" alt="Documentación para Estructurar Proyectos en Vibe Coding — Matheus Mello" width="100%">
+<img src="assets/banner-es.svg" alt="Documentación para Estructurar Proyectos en Vibe Coding — Matheus Mello" width="100%">
 
 *Ocho documentos para escribir antes de pedir una sola línea de código a la IA, para que tu agente construya lo que decidiste en vez de inventar lo que adivinó: producto, diseño, arquitectura, datos, seguridad, estilo de código, pruebas y cómo trabaja la IA contigo.*
 
