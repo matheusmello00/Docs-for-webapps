@@ -88,14 +88,6 @@ Cole o prompt de arranque do `AGENTS.md` no seu agente, descreva sua ideia em du
 
 Utilizei esse modelo de documentação para estruturar meus próprios web apps — ferramentas de produto como **Smart Prioritizer**, **Product Builder Canvas**, **Planner Docs** e **Agent.MD**, publicados no meu portfólio em [matheusmello.lovable.app](https://matheusmello.lovable.app). Escrever os oito documentos antes foi o que manteve cada app coerente da primeira à última tela: o agente parou de adivinhar o produto, o modelo de dados e a identidade visual, porque tudo já estava decidido em arquivos que ele lê antes de programar.
 
-## 🙏 Créditos
-
-O framework dos 8 documentos foi popularizado por [Diego García (@diegoeldemarketing)](https://www.instagram.com/diegoeldemarketing/) no conteúdo dele sobre vibe coding. Este repositório é a minha edição expandida, em português do Brasil, desse framework: templates reescritos, prompts de preenchimento dentro de cada arquivo e guardas extras (campos derivados, testes de isolamento entre usuários, RGPD, tokens de design e modo escuro, convenções de git e registro de decisões).
-
-## 📄 Licença
-
-MIT — copie, adapte, use nos seus projetos. Veja [LICENSE](LICENSE).
-
 ## 👤 Autor
 
 Feito por [Matheus Mello](https://github.com/matheusmello00)

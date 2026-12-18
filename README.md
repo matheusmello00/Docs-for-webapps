@@ -88,14 +88,6 @@ Paste the kickoff prompt from `AGENTS.md` into your agent, describe your idea in
 
 I used this documentation model to structure my own web apps — product tools such as **Smart Prioritizer**, **Product Builder Canvas**, **Planner Docs** and **Agent.MD**, published in my portfolio at [matheusmello.lovable.app](https://matheusmello.lovable.app). Writing the eight documents first is what kept each app coherent from the first screen to the last: the agent stopped guessing the product, the data model and the visual identity, because all of it was already decided in files it reads before coding.
 
-## 🙏 Credits
-
-The 8-document framework was popularized by [Diego García (@diegoeldemarketing)](https://www.instagram.com/diegoeldemarketing/) in his vibe-coding content. This repository is my own expanded, Brazilian Portuguese edition of that framework: rewritten templates, fill-in prompts inside every file, and extra guardrails (derived fields, user-isolation tests, RGPD/GDPR, design tokens and dark mode, git conventions and a decision log).
-
-## 📄 License
-
-MIT — copy it, adapt it, use it in your projects. See [LICENSE](LICENSE).
-
 ## 👤 Author
 
 Built by [Matheus Mello](https://github.com/matheusmello00)
